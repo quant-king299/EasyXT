@@ -53,22 +53,12 @@ def main():
 
     # 检查转换器（独立仓库，可选）
     print("\n[*] 检查转换器...")
-    try:
-        from code_converter.converters.jq_to_ptrade_unified_v3 import JQToPtradeUnifiedConverter as JQToPtradeConverter
-        converter = JQToPtradeConverter()
-        print(f"  [OK] 转换器已加载")
-        print(f"    - API映射规则: {len(converter.api_mapping)} 条")
-        print(f"    - 不支持的API: {len(converter.unsupported_apis)} 个")
-    except ImportError as e:
-        print(f"  [SKIP] 转换器未安装: {e}")
-        print(f"    聚宽转PTrade功能将不可用")
-        print(f"    安装方式: git clone https://github.com/quant-king299/JQ2PTrade.git code_converter")
+    print("聚宽转 PTrade：https://github.com/quant-king299/miniptrade")
 
     # 检查GUI组件
     print("\n[*] 检查GUI组件...")
     required_files = [
         'gui_app/main_window.py',
-        'gui_app/widgets/jq_to_ptrade_widget.py',
     ]
 
     for file_path in required_files:

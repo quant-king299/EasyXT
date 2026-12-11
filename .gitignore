@@ -524,3 +524,5 @@ docs/SIGNAL_RELAY_INTEGRATION.md
 # 本地运行目录与 AI 工具文件
 .easyxt/
 iwagent.md
+# Optional standalone JQ2PTrade checkout for legacy QMT validation tools
+/code_converter/

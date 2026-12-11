@@ -1413,53 +1413,13 @@ python run_gui.py
 
 ## 代码转换相关
 
-### 11. 聚宽转PTrade：需要安装miniQMT吗？可以独立运行吗？
+### 11. 聚宽转 PTrade 要安装 EasyXT 吗？
 
-**完全可以独立运行，不需要安装 miniQMT！**
+可以独立使用 [MiniPTrade](https://github.com/quant-king299/miniptrade) 完成转换和本地回测。
 
-聚宽转PTrade 模块（`code_converter/`）是一个纯代码转换工具，把聚宽的 API 语法翻译成 PTrade 的语法。它与 QMT/easy_xt 完全没有依赖关系。
+### 12. 从哪里打开转换工具？
 
-| 问题 | 回答 |
-|------|------|
-| 需要 miniQMT 吗？ | 不需要 |
-| 需要 easy_xt 吗？ | 不需要 |
-| 需要 xtquant 吗？ | 不需要 |
-| 需要启动 QMT 客户端吗？ | 不需要 |
-| 转换后的代码在哪里运行？ | 复制到 PTrade 平台运行 |
-
-项目中的 QMT 相关模块（easy_xt、xtquant 等）是给 QMT 用户用的，和 PTrade 没有关系，可以忽略。
-
----
-
-### 12. 聚宽转PTrade：如何使用？
-
-#### 方式一：图形界面（推荐）
-
-1. 从 GitHub 下载项目代码
-2. 进入 `code_converter` 文件夹
-3. 双击 `run_converter.bat`，弹出图形界面
-4. 选择你的聚宽策略 .py 文件，点击"开始转换"
-5. 点击"保存结果"，将转换后的代码复制到 PTrade 平台运行
-
-#### 方式二：命令行
-
-```bash
-cd code_converter
-python cli.py 你的聚宽策略.py -o ptrade策略.py
-```
-
-#### 方式三：学习参考
-
-`code_converter/代码转换学习-demo/` 目录提供了学习资料：
-
-| 文件 | 说明 |
-|------|------|
-| `jq_code_demo.py` | 聚宽策略示例代码 |
-| `trans_PTrade.txt` | 转换后的 PTrade 代码 |
-| `check_before.txt` | 转换前后的对比说明 |
-| `聚宽一键迁移ptrade代码转换使用手册.docx` | 完整的使用手册 |
-
-> **注意**：部分复杂的聚宽 API（如 get_fundamentals 的复杂 query）转换后可能需要手动微调，转换器会给出提示。
+在 EasyXT 的「JQ转Ptrade」标签页打开 MiniPTrade 项目，按其说明安装并使用「转换」页面。大 QMT 策略迁移可使用独立的 [JQ2PTrade](https://github.com/quant-king299/JQ2PTrade)。
 
 ---
 
