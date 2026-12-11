@@ -606,14 +606,11 @@ gui_app/main_window.py
 ### 克隆项目
 
 ```bash
-# 克隆时加 --recursive，否则 code_converter/ 目录为空
-git clone --recursive https://github.com/quant-king299/EasyXT.git
-
-# 如果已经克隆过，用这条命令拉取子模块
-git submodule update --init
+git clone https://github.com/quant-king299/EasyXT.git
+cd EasyXT
 ```
 
-> `code_converter/` 是独立的子模块 [JQ2PTrade](https://github.com/quant-king299/JQ2PTrade)（聚宽策略转PTrade代码转换器），可按需使用。
+聚宽转 PTrade 请使用 [MiniPTrade](https://github.com/quant-king299/miniptrade)。大 QMT 迁移请单独检出 [JQ2PTrade](https://github.com/quant-king299/JQ2PTrade)。部分 QMT 验证工具仍使用 EasyXT 根目录下的 `code_converter` 路径，运行这些工具时可将 JQ2PTrade 独立克隆到该目录。
 
 ### 快速安装
 

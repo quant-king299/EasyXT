@@ -503,3 +503,6 @@ docs/公众号文章/Mac使用EasyXT访问Windows数据源-UU远程端口映射�
 
 # 实时行情桥接（VIP功能，不提交到GitHub）
 easy_xt/realtime_bridge/
+
+# Optional standalone JQ2PTrade checkout
+/code_converter/
