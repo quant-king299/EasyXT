@@ -503,3 +503,24 @@ docs/公众号文章/Mac使用EasyXT访问Windows数据源-UU远程端口映射�
 
 # 实时行情桥接（VIP功能，不提交到GitHub）
 easy_xt/realtime_bridge/
+
+# 宣传片录屏素材（体积大，不入库）
+video-assets/
+
+# 粉丝优化版 EasyXT（本地工作副本，不提交）
+粉丝优化easyxt/
+# ============================================================
+# IwAgent 对话产出目录 —— 禁止上传 GitHub
+# 所有 AI 对话产出的文件统一放这里，避免误传到远程仓库
+# ============================================================
+.iwagent/
+
+# 信号中继/共享内存（VIP功能，不提交到GitHub，后续传知识星球）
+easy_xt/signal_relay.py
+easy_xt/qmt_shm_receiver.py
+easy_xt/qmt_shm_relay.py
+docs/SIGNAL_RELAY_INTEGRATION.md
+
+# 本地运行目录与 AI 工具文件
+.easyxt/
+iwagent.md
